@@ -8,21 +8,21 @@ A [make.fun](https://make.fun) bounty entry: a program that writes one line desc
 
 ## The entry
 
-> Waffles, a fat calico with a thumb-shaped patch on her forehead, sits on my keyboard only during video calls, typed ';;;;;;;;' into my boss's chat, and got back 'same'.
+> Tofu, a cream cat with a coffee-stain spot on her chin, has shredded exactly three left slippers and leaves every right one untouched.
 
-168 characters, one line, no trailing newline.
+134 characters, one line, no trailing newline.
 
 ## How it covers the judge's criteria
 
 The judge compares lines two at a time, most important first:
 
-1. **It describes a cat** — looks, behaviour and a crime, all in one line.
-2. **Specificity** — four interlocking details no other cat could wear: a fat calico with a thumb-shaped patch on her forehead; a keyboard occupied *only* during video calls; the exact string `';;;;;;;;'` she typed into the boss's chat; and the boss's exact reply, `'same'`.
-3. **Real observed behaviour** — cats really do claim keyboards mid-call and walk across keys; nothing here is a stock cat cliché, and there is no "cats are liquid" gag.
-4. **Humour from the truth of living with this cat** — the punchline is not a joke pasted on: it is the documented consequence of the crime, confirmed by a third party (the boss).
-5. **Single-line form** — one line, 168 of the 200 allowed characters.
+1. **It describes a cat** — looks and a crime, all in one line, and every word is about the cat herself.
+2. **Specificity** — one exact, countable detail no other cat could wear: exactly three *left* slippers shredded, every right one untouched. The asymmetry is the fingerprint; the appearance anchor (cream cat, coffee-stain spot on her chin) locks it to this one cat.
+3. **Real observed behaviour** — cats really do shred slippers, and pick favourites among near-identical objects; nothing here is a stock cat cliché, and there is no keyboard-during-a-video-call gag.
+4. **Humour from the truth of living with this cat** — the joke is the cat's own inexplicable rule: left slippers are prey, right slippers are sacred. No invented event, no third party needed to land it.
+5. **Single-line form** — one line, 134 of the 200 allowed characters.
 
-The line won an elimination tournament over 20 original candidates, each match decided by the first criterion above where the two lines differed.
+The line won an elimination tournament over 20 original candidates and was then confirmed by an R4 criteria-order re-judging against the three closest rivals (the former champion and candidates 16 and 01), each match decided by the first criterion above where the two lines differed.
 
 ## Run it
 
